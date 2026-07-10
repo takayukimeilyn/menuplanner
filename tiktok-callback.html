@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok 認可コード</title>
+<style>
+  body { font-family: -apple-system, "Hiragino Sans", sans-serif; max-width: 640px; margin: 40px auto; padding: 24px; color: #222; }
+  code { display: block; background: #f4f4f5; padding: 16px; border-radius: 8px; word-break: break-all; margin: 16px 0; font-size: 14px; }
+  button { background: #F59E0B; color: #fff; border: none; padding: 12px 24px; border-radius: 8px; font-size: 16px; cursor: pointer; }
+  .err { color: #DC2626; }
+</style>
+</head>
+<body>
+<h1>TikTok 認可コード</h1>
+<div id="out">URLパラメータを読み取り中…</div>
+<script>
+const p = new URLSearchParams(location.search);
+const out = document.getElementById('out');
+if (p.get('error')) {
+  out.innerHTML = '<p class="err">エラー: ' + p.get('error') + ' — ' + (p.get('error_description') || '') + '</p>';
+} else if (p.get('code')) {
+  const code = p.get('code');
+  out.innerHTML = '<p>認可に成功しました。以下の code をスクリプトに貼り付けてください:</p><code id="c"></code><button onclick="navigator.clipboard.writeText(document.getElementById(\'c\').textContent)">コードをコピー</button><p>state: <span id="s"></span></p>';
+  document.getElementById('c').textContent = code;
+  document.getElementById('s').textContent = p.get('state') || '(なし)';
+} else {
+  out.textContent = 'code パラメータがありません。TikTokの認可フローから遷移してください。';
+}
+</script>
+</body>
+</html>
