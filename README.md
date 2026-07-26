@@ -1,0 +1,95 @@
+# 家族アプリ工房 — 開発者ハブサイト
+
+個人開発アプリのハブサイト(リンクインバイオ兼 App Store Connect 登録用 developer site)。
+GitHub Pages でホスティングしています。ビルドツール不要のプレーンな HTML/CSS/JS 構成です。
+
+## ディレクトリ構成
+
+```
+index.html            トップ(ハブページ)
+apps/index.html       全アプリ一覧
+apps/<slug>/          各アプリの個別ページ(scripts/build-app-pages.mjs で自動生成)
+privacy/              プライバシーポリシー
+contact/              お問い合わせ
+privacy-policy.html   旧URL → /privacy/ への転送(ASC登録済みURLを壊さないため)
+data/apps.json        アプリ一覧データ(ここが唯一のデータソース)
+js/config.js          GA4測定ID・SNSリンクの設定
+css/style.css         サイト共通スタイル
+scripts/build-app-pages.mjs  個別ページの生成スクリプト
+```
+
+トップページと一覧ページは `data/apps.json` を JS で読み込んで描画します。
+個別ページ(`/apps/<slug>/`)は SEO・OGP のために静的 HTML として生成します。
+
+## アプリの追加方法
+
+1. `data/apps.json` の `apps` 配列に1件追加する:
+
+```json
+{
+  "slug": "my-new-app",
+  "name": "アプリ名",
+  "appStoreId": "1234567890",
+  "stage": "elementary",
+  "featured": false,
+  "short": "一覧カードに表示するひとこと説明。",
+  "seoDescription": "個別ページのリード文。検索キーワードを自然に含める。",
+  "features": ["主な機能1", "主な機能2"],
+  "targetUsers": ["こんな方に1"]
+}
+```
+
+   - `slug` … URL 用(英小文字とハイフン)
+   - `stage` … セクション振り分け: `prenatal` / `baby` / `preschool` / `elementary` / `family` / `other`
+   - `featured: true` にするとトップの「注目のアプリ」に大きく表示
+   - `iconUrl` を追加すると、プレースホルダーの代わりにその画像をアイコンとして表示
+
+2. 個別ページを再生成する(Node.js が必要。依存パッケージなし):
+
+```sh
+node scripts/build-app-pages.mjs
+```
+
+3. 生成された `apps/<slug>/index.html` ごとコミットして push する。
+
+トップページ・一覧ページは apps.json を読むだけなので再生成不要です。
+apps.json から削除したアプリのディレクトリは、スクリプトが自動で掃除します。
+
+## GA4 ID の設定方法
+
+`js/config.js` の `GA4_ID` に測定 ID を設定します:
+
+```js
+GA4_ID: "G-XXXXXXXXXX",
+```
+
+- 空文字(`""`)のままなら GA スクリプト自体を読み込みません(開発中も安全)
+- 設定すると全ページで計測が始まり、以下のイベントも自動送信されます
+  - App Store バッジのクリック → `select_content`(`content_type: "appstore_badge"`, `app_name`, `page_location`)
+  - SNS リンクのクリック → `select_content`(`content_type: "sns_link"`, `sns_name`, `page_location`)
+
+SNS リンクも同じ `js/config.js` の `SNS` に URL を設定します。空のものはアイコン自体が表示されません。
+
+## 独自ドメイン接続時の手順
+
+1. リポジトリのルートに `CNAME` ファイルを作成し、ドメイン名だけを書く:
+
+   ```
+   example.com
+   ```
+
+2. DNS を設定する:
+   - Apex ドメイン(example.com)の場合 … `A` レコードを GitHub Pages の IP に向ける
+     (`185.199.108.153` / `185.199.109.153` / `185.199.110.153` / `185.199.111.153`)
+   - サブドメイン(www.example.com など)の場合 … `CNAME` レコードで `takayukimeilyn.github.io` に向ける
+
+3. GitHub リポジトリの Settings → Pages → Custom domain にドメインを入力し、
+   「Enforce HTTPS」を有効にする(証明書発行に少し時間がかかる)
+
+4. サイト内の絶対 URL を新ドメインに更新する:
+   - `scripts/build-app-pages.mjs` の `SITE_BASE` を書き換えて再実行
+   - `index.html` / `apps/index.html` / `privacy/index.html` / `contact/index.html` /
+     `privacy-policy.html` 内の `canonical` と `og:image` / `og:url` の URL を置換
+
+5. App Store Connect のサポート URL / マーケティング URL は、各アプリの次回アップデート提出時に
+   `https://新ドメイン/apps/<slug>/` へ順次更新する
