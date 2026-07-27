@@ -6,20 +6,35 @@ GitHub Pages でホスティングしています。ビルドツール不要の�
 ## ディレクトリ構成
 
 ```
-index.html            トップ(ハブページ)
-apps/index.html       全アプリ一覧
+index.html            トップ(ハブページ・日本語)
+apps/index.html       全アプリ一覧(日本語)
 apps/<slug>/          各アプリの個別ページ(scripts/build-app-pages.mjs で自動生成)
+en/                   英語版(トップ/apps/privacy/contact、構成は日本語版と同じ)
 privacy/              プライバシーポリシー
 contact/              お問い合わせ
 privacy-policy.html   旧URL → /privacy/ への転送(ASC登録済みURLを壊さないため)
-data/apps.json        アプリ一覧データ(ここが唯一のデータソース)
+privacy-policy-en.html 旧URL → /en/privacy/ への転送
+data/apps.json        アプリ一覧データ(ここが唯一のデータソース。英語は各アプリの en フィールド)
 js/config.js          GA4測定ID・SNSリンクの設定
+js/lang.js            ブラウザ言語による日英自動振り分け
 css/style.css         サイト共通スタイル
-scripts/build-app-pages.mjs  個別ページの生成スクリプト
+scripts/build-app-pages.mjs  個別ページの生成スクリプト(日英2言語分)
+scripts/fetch-icons.mjs      App Storeからアイコンを取得
 ```
 
 トップページと一覧ページは `data/apps.json` を JS で読み込んで描画します。
-個別ページ(`/apps/<slug>/`)は SEO・OGP のために静的 HTML として生成します。
+個別ページ(`/apps/<slug>/` と `/en/apps/<slug>/`)は SEO・OGP のために静的 HTML として生成します。
+
+## 多言語(日英)の仕組み
+
+- 英語版は `/en/` 配下に日本語版と同じ構成で存在します
+- 全ページに `hreflang` タグがあり、Google検索は言語に合ったページを表示します
+- `js/lang.js` がブラウザ言語を見て自動転送します
+  (日本語以外 → `/en/`、日本語 → 日本語版。転送先は各ページの hreflang から取得)
+- ヘッダーの言語スイッチャーで選んだ言語は `localStorage` に記憶され、以後は自動転送より優先されます
+- 検索エンジンのクローラー(UA判定)と自動化ブラウザ(`navigator.webdriver`)は転送しません(SEO対策)
+- Lighthouse を日本語ページに対して実行するときは、ブラウザ言語を日本語にしてください
+  (例: `--chrome-flags="--accept-lang=ja-JP --lang=ja-JP"`)。英語ロケールのままだと英語版へ転送されます
 
 ## アプリの追加方法
 
@@ -35,9 +50,19 @@ scripts/build-app-pages.mjs  個別ページの生成スクリプト
   "short": "一覧カードに表示するひとこと説明。",
   "seoDescription": "個別ページのリード文。検索キーワードを自然に含める。",
   "features": ["主な機能1", "主な機能2"],
-  "targetUsers": ["こんな方に1"]
+  "targetUsers": ["こんな方に1"],
+  "iconUrl": "images/icons/my-new-app.jpg",
+  "en": {
+    "name": "App Name (English)",
+    "short": "One-line description for list cards.",
+    "seoDescription": "Lead text for the English app page.",
+    "features": ["Feature 1", "Feature 2"],
+    "targetUsers": ["Who it's for"]
+  }
 }
 ```
+
+`en` を省略した場合、英語ページには日本語の文言がそのまま表示されます。
 
    - `slug` … URL 用(英小文字とハイフン)
    - `stage` … セクション振り分け: `prenatal` / `baby` / `preschool` / `elementary` / `family` / `other`

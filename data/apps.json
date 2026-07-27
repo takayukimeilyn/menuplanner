@@ -17,7 +17,21 @@
         "ピアノ練習の習慣づけに悩む親子",
         "音感を育てたい未就学児〜小学生"
       ],
-      "iconUrl": "images/icons/piano-follow.jpg"
+      "iconUrl": "images/icons/piano-follow.jpg",
+      "en": {
+        "name": "Piano Follow — Piano Practice",
+        "short": "Follow the score by sound — piano practice kids stick with.",
+        "seoDescription": "Struggling to keep kids practicing piano? Piano Follow listens as you play and follows the score, making daily piano practice and ear training fun for kids and parents.",
+        "features": [
+          "Practice mode that follows your playing by sound",
+          "Ear training",
+          "Daily practice log"
+        ],
+        "targetUsers": [
+          "Parents and kids building a piano practice habit",
+          "Preschoolers and elementary kids developing their musical ear"
+        ]
+      }
     },
     {
       "slug": "flash-anzan",
@@ -38,7 +52,23 @@
         "そろばん・暗算検定の練習をしたい子",
         "通勤時間に脳トレしたい大人"
       ],
-      "iconUrl": "images/icons/flash-anzan.jpg"
+      "iconUrl": "images/icons/flash-anzan.jpg",
+      "en": {
+        "name": "Flash Anzan — Soroban Mental Math",
+        "short": "Level up mental math with exam-style grades and ranks.",
+        "seoDescription": "Flash mental math training with soroban-exam-style grades, promotion tests, and rankings. Three minutes a day makes mental calculation dramatically faster — for kids and adults.",
+        "features": [
+          "Grades and ranks aligned with soroban exam standards",
+          "Progress graphs and a practice calendar",
+          "Weekly and all-time rankings",
+          "Adjustable digits and speed"
+        ],
+        "targetUsers": [
+          "Students who want faster mental math",
+          "Kids preparing for soroban and anzan exams",
+          "Adults who enjoy brain training"
+        ]
+      }
     },
     {
       "slug": "happy-ear-pitch",
@@ -56,7 +86,20 @@
         "音感を育てたい幼児の親子",
         "ピアノ・音楽教室に通うお子さま"
       ],
-      "iconUrl": "images/icons/happy-ear-pitch.jpg"
+      "iconUrl": "images/icons/happy-ear-pitch.jpg",
+      "en": {
+        "name": "Happy Ear & Pitch — Perfect Pitch Quiz",
+        "short": "Playful ear training for kids and parents.",
+        "seoDescription": "A quiz-style ear training app that helps children develop perfect and relative pitch — ideal for the early years when musical ears grow fastest.",
+        "features": [
+          "Quiz-style pitch training",
+          "Simple controls small children can use"
+        ],
+        "targetUsers": [
+          "Parents nurturing their child's musical ear",
+          "Kids taking piano or music lessons"
+        ]
+      }
     },
     {
       "slug": "tokei-renshu",
@@ -73,7 +116,19 @@
       "targetUsers": [
         "時計の読み方を覚えたい幼児〜小学校低学年"
       ],
-      "iconUrl": "images/icons/tokei-renshu.jpg"
+      "iconUrl": "images/icons/tokei-renshu.jpg",
+      "en": {
+        "name": "Clock Practice — Learn to Tell Time",
+        "short": "Spin the hands and learn to read the clock through play.",
+        "seoDescription": "A playful clock-learning app for young children. Kids turn the hands themselves and naturally build a sense of time.",
+        "features": [
+          "Interactive hands-on clock",
+          "Step-by-step practice modes"
+        ],
+        "targetUsers": [
+          "Kids learning to tell time, from preschool to early elementary"
+        ]
+      }
     },
     {
       "slug": "pattern-line",
@@ -91,7 +146,20 @@
         "考える力を育てたい幼児の親子",
         "小学校受験の図形・規則性対策"
       ],
-      "iconUrl": "images/icons/pattern-line.jpg"
+      "iconUrl": "images/icons/pattern-line.jpg",
+      "en": {
+        "name": "Pattern Line: Pattern Puzzles",
+        "short": "Pattern puzzles that build logical thinking.",
+        "seoDescription": "Find the rule and solve the pattern. Puzzles that build the foundations of logical thinking, one pattern at a time.",
+        "features": [
+          "Pattern recognition puzzles",
+          "Family-friendly design"
+        ],
+        "targetUsers": [
+          "Parents raising little problem-solvers",
+          "Kids practicing shape and pattern questions"
+        ]
+      }
     },
     {
       "slug": "tens-friends",
@@ -109,7 +177,20 @@
         "算数の準備をしたい年中・年長さん",
         "足し算でつまずきたくない低学年"
       ],
-      "iconUrl": "images/icons/tens-friends.jpg"
+      "iconUrl": "images/icons/tens-friends.jpg",
+      "en": {
+        "name": "10's Friends - Number Puzzle",
+        "short": "A number puzzle that builds the “make ten” sense.",
+        "seoDescription": "Master number bonds of ten through play — the number sense kids need before addition clicks.",
+        "features": [
+          "Make-ten puzzles",
+          "Difficulty designed for preschoolers and up"
+        ],
+        "targetUsers": [
+          "Preschoolers getting ready for math",
+          "Early graders who struggle with addition"
+        ]
+      }
     },
     {
       "slug": "number-speed",
@@ -127,7 +208,20 @@
         "集中力を鍛えたい子ども",
         "スキマ時間に脳トレしたい大人"
       ],
-      "iconUrl": "images/icons/number-speed.jpg"
+      "iconUrl": "images/icons/number-speed.jpg",
+      "en": {
+        "name": "Number Speed - Brain Training Tap",
+        "short": "Tap 1 to N as fast as you can — test focus and reflexes.",
+        "seoDescription": "Tap the numbers in order as fast as you can. A brain-training game for kids' concentration and adults' mental workouts.",
+        "features": [
+          "Time attack mode",
+          "Simple, addictive rules"
+        ],
+        "targetUsers": [
+          "Kids building concentration",
+          "Adults who like quick brain training"
+        ]
+      }
     },
     {
       "slug": "number-beam",
@@ -145,7 +239,20 @@
         "算数好きになってほしい小学生",
         "計算の土台を鍛えたい親子"
       ],
-      "iconUrl": "images/icons/number-beam.jpg"
+      "iconUrl": "images/icons/number-beam.jpg",
+      "en": {
+        "name": "Number Beam - Math Vision Game",
+        "short": "Train your number sense — see quantities at a glance.",
+        "seoDescription": "A math game that trains number sense — the ability to see quantities at a glance, the foundation of fast calculation.",
+        "features": [
+          "Number sense training",
+          "Game-style stages"
+        ],
+        "targetUsers": [
+          "Kids learning to love math",
+          "Families building calculation foundations"
+        ]
+      }
     },
     {
       "slug": "number-grid-sudoku",
@@ -162,7 +269,19 @@
       "targetUsers": [
         "論理パズルが好きな小学生〜大人"
       ],
-      "iconUrl": "images/icons/number-grid-sudoku.jpg"
+      "iconUrl": "images/icons/number-grid-sudoku.jpg",
+      "en": {
+        "name": "Number Grid: Sudoku",
+        "short": "Simple sudoku that builds logical thinking.",
+        "seoDescription": "A clean, easy-to-play sudoku app — logic training for kids and brain exercise for adults.",
+        "features": [
+          "Multiple difficulty levels",
+          "Simple UI"
+        ],
+        "targetUsers": [
+          "Puzzle lovers from elementary school to adults"
+        ]
+      }
     },
     {
       "slug": "word-slash",
@@ -180,7 +299,20 @@
         "語彙を増やしたい小学生",
         "ことば遊びが好きな親子"
       ],
-      "iconUrl": "images/icons/word-slash.jpg"
+      "iconUrl": "images/icons/word-slash.jpg",
+      "en": {
+        "name": "Word Slash: Find Opposites",
+        "short": "Slash the opposite word — a fast-paced vocabulary game.",
+        "seoDescription": "Learn antonyms in a fast, fun word game that grows vocabulary through play.",
+        "features": [
+          "Antonym quiz game",
+          "Fast, satisfying controls"
+        ],
+        "targetUsers": [
+          "Kids growing their vocabulary",
+          "Families who love word games"
+        ]
+      }
     },
     {
       "slug": "ai-naming",
@@ -197,7 +329,19 @@
       "targetUsers": [
         "赤ちゃんの名前に悩むプレパパ・プレママ"
       ],
-      "iconUrl": "images/icons/ai-naming.jpg"
+      "iconUrl": "images/icons/ai-naming.jpg",
+      "en": {
+        "name": "AI Baby Name Finder (Japanese)",
+        "short": "Swipe name cards — AI learns your taste and suggests names.",
+        "seoDescription": "Baby naming support powered by AI. Swipe left or right on Japanese name cards and get suggestions matched to your taste.",
+        "features": [
+          "Learns your taste from swipes",
+          "AI name suggestions"
+        ],
+        "targetUsers": [
+          "Expecting parents searching for the perfect Japanese name"
+        ]
+      }
     },
     {
       "slug": "baby-translator",
@@ -214,7 +358,19 @@
       "targetUsers": [
         "泣いている理由がわからず困っている新米パパ・ママ"
       ],
-      "iconUrl": "images/icons/baby-translator.jpg"
+      "iconUrl": "images/icons/baby-translator.jpg",
+      "en": {
+        "name": "Baby Translator — Cry Analysis",
+        "short": "AI analyzes your baby's cry. Soothing sounds included.",
+        "seoDescription": "AI helps you understand why your baby is crying, with soothing sleep sounds — support for brand-new parents.",
+        "features": [
+          "AI cry analysis",
+          "Soothing sleep sounds"
+        ],
+        "targetUsers": [
+          "New parents wondering why the baby is crying"
+        ]
+      }
     },
     {
       "slug": "baby-bilingual",
@@ -232,7 +388,20 @@
         "おうち英語を始めたい親子",
         "英語の発音に自信がないパパ・ママ"
       ],
-      "iconUrl": "images/icons/baby-bilingual.jpg"
+      "iconUrl": "images/icons/baby-bilingual.jpg",
+      "en": {
+        "name": "Baby Bilingual — Picture Book Read-Aloud",
+        "short": "Snap a photo of an English picture book — hear native narration.",
+        "seoDescription": "Photograph an English picture book and hear it read aloud in a native voice. Enjoy English story time together, whatever your own English level.",
+        "features": [
+          "Photograph a book, hear native narration",
+          "Simple design for parents and kids"
+        ],
+        "targetUsers": [
+          "Families starting English at home",
+          "Parents unsure of their English pronunciation"
+        ]
+      }
     },
     {
       "slug": "family-calendar",
@@ -249,7 +418,19 @@
       "targetUsers": [
         "家事分担のすれ違いをなくしたい共働き夫婦"
       ],
-      "iconUrl": "images/icons/family-calendar.jpg"
+      "iconUrl": "images/icons/family-calendar.jpg",
+      "en": {
+        "name": "Family Calendar",
+        "short": "Share childcare and chores — visibly and fairly.",
+        "seoDescription": "A shared calendar that makes childcare and household duties visible, ending the “I told you” battles.",
+        "features": [
+          "Shared chores and childcare tasks",
+          "Visible division of duties"
+        ],
+        "targetUsers": [
+          "Working couples balancing chores and childcare"
+        ]
+      }
     },
     {
       "slug": "station-elevator",
@@ -266,7 +447,19 @@
         "ベビーカーで電車移動する親",
         "車椅子ユーザー"
       ],
-      "iconUrl": "images/icons/station-elevator.jpg"
+      "iconUrl": "images/icons/station-elevator.jpg",
+      "en": {
+        "name": "Station Elevator Map (Japan)",
+        "short": "Find station elevator exits on a map — stroller-friendly.",
+        "seoDescription": "Find elevator exits at Japanese train stations on a map — a strong ally for stroller and wheelchair travel.",
+        "features": [
+          "Map search for station elevators"
+        ],
+        "targetUsers": [
+          "Parents riding trains with a stroller",
+          "Wheelchair users"
+        ]
+      }
     },
     {
       "slug": "hotcook-recipes",
@@ -283,7 +476,19 @@
       "targetUsers": [
         "ホットクックで毎日の料理を時短したい家庭"
       ],
-      "iconUrl": "images/icons/hotcook-recipes.jpg"
+      "iconUrl": "images/icons/hotcook-recipes.jpg",
+      "en": {
+        "name": "Hotcook Recipe Collection",
+        "short": "Find popular Hotcook recipes with menu numbers and times.",
+        "seoDescription": "A recipe search app for the Sharp Hotcook. Find popular dishes instantly, complete with menu numbers and cooking times.",
+        "features": [
+          "Hotcook-only recipe search",
+          "Menu numbers and cooking times"
+        ],
+        "targetUsers": [
+          "Households saving time with a Hotcook"
+        ]
+      }
     },
     {
       "slug": "bento-recipes",
@@ -300,7 +505,19 @@
       "targetUsers": [
         "毎朝のお弁当作りに悩む家庭"
       ],
-      "iconUrl": "images/icons/bento-recipes.jpg"
+      "iconUrl": "images/icons/bento-recipes.jpg",
+      "en": {
+        "name": "Bento Recipes — Meal Planner & Shopping List",
+        "short": "Plan daily bento and dinner menus with ease.",
+        "seoDescription": "Plan bento and dinner menus on a calendar with automatic shopping lists — no more “what's for lunch tomorrow?”",
+        "features": [
+          "Meal planning calendar",
+          "Shopping lists"
+        ],
+        "targetUsers": [
+          "Families packing lunches every morning"
+        ]
+      }
     },
     {
       "slug": "ouchi-gohan",
@@ -317,7 +534,19 @@
       "targetUsers": [
         "レシピがブラウザのブックマークに散らばっている人"
       ],
-      "iconUrl": "images/icons/ouchi-gohan.jpg"
+      "iconUrl": "images/icons/ouchi-gohan.jpg",
+      "en": {
+        "name": "Ouchi Gohan — Save Favorite Recipes",
+        "short": "Save recipes you find online and plan your meals.",
+        "seoDescription": "Collect favorite recipes from around the web in one place and turn them into meal plans.",
+        "features": [
+          "Recipe bookmarking",
+          "Meal planning"
+        ],
+        "targetUsers": [
+          "Anyone with recipes scattered across browser bookmarks"
+        ]
+      }
     },
     {
       "slug": "interview-ai",
@@ -334,7 +563,19 @@
       "targetUsers": [
         "面接本番前に練習したい就活生・転職者・受験生"
       ],
-      "iconUrl": "images/icons/interview-ai.jpg"
+      "iconUrl": "images/icons/interview-ai.jpg",
+      "en": {
+        "name": "Interview Practice AI",
+        "short": "AI plays the interviewer — practice for jobs, school, and more.",
+        "seoDescription": "Mock interviews with an AI interviewer — practice for job hunting, career changes, school admissions, and part-time job interviews.",
+        "features": [
+          "AI mock interviews",
+          "Feedback on your answers"
+        ],
+        "targetUsers": [
+          "Anyone preparing for an upcoming interview"
+        ]
+      }
     },
     {
       "slug": "expenses99",
@@ -350,7 +591,18 @@
       "targetUsers": [
         "家計簿が続かなかった人"
       ],
-      "iconUrl": "images/icons/expenses99.jpg"
+      "iconUrl": "images/icons/expenses99.jpg",
+      "en": {
+        "name": "Expenses99: Expense Tracker",
+        "short": "An expense tracker simple enough to stick with.",
+        "seoDescription": "A simple, sustainable expense tracker. Log spending in seconds and see where your money goes.",
+        "features": [
+          "Quick expense logging"
+        ],
+        "targetUsers": [
+          "Anyone who never stuck with a budgeting app"
+        ]
+      }
     },
     {
       "slug": "video-english",
@@ -367,7 +619,19 @@
       "targetUsers": [
         "動画を使って英語学習したい人"
       ],
-      "iconUrl": "images/icons/video-english.jpg"
+      "iconUrl": "images/icons/video-english.jpg",
+      "en": {
+        "name": "Learn Languages with Videos",
+        "short": "Learn with your favorite videos — instant subtitle translation.",
+        "seoDescription": "Language learning with videos you love: on-the-spot subtitle translation and summaries keep it fun.",
+        "features": [
+          "Instant subtitle translation",
+          "Video summaries"
+        ],
+        "targetUsers": [
+          "Learners who study with videos"
+        ]
+      }
     },
     {
       "slug": "todo-list",
@@ -383,7 +647,18 @@
       "targetUsers": [
         "タスク管理をシンプルに続けたい人"
       ],
-      "iconUrl": "images/icons/todo-list.jpg"
+      "iconUrl": "images/icons/todo-list.jpg",
+      "en": {
+        "name": "To Do List: Categorize simply",
+        "short": "A simple to-do list organized by priority and category.",
+        "seoDescription": "Keep daily tasks simple: organize by priority and category, and get things done.",
+        "features": [
+          "Organize tasks by priority and category"
+        ],
+        "targetUsers": [
+          "Anyone who wants task management that stays simple"
+        ]
+      }
     },
     {
       "slug": "hawaii-navi",
@@ -399,7 +674,18 @@
       "targetUsers": [
         "ハワイ旅行を計画中の人"
       ],
-      "iconUrl": "images/icons/hawaii-navi.jpg"
+      "iconUrl": "images/icons/hawaii-navi.jpg",
+      "en": {
+        "name": "Hawaii Navi",
+        "short": "Find the places you'll love in Hawaii.",
+        "seoDescription": "A travel guide app for finding sightseeing spots across Hawaii.",
+        "features": [
+          "Sightseeing spot search"
+        ],
+        "targetUsers": [
+          "Anyone planning a trip to Hawaii"
+        ]
+      }
     },
     {
       "slug": "ishigaki-guide",
@@ -415,7 +701,18 @@
       "targetUsers": [
         "石垣島旅行を計画中の人"
       ],
-      "iconUrl": "images/icons/ishigaki-guide.jpg"
+      "iconUrl": "images/icons/ishigaki-guide.jpg",
+      "en": {
+        "name": "Ishigaki Island Guide",
+        "short": "Explore Ishigaki Island's sights on a map.",
+        "seoDescription": "A travel guide app for exploring Ishigaki Island's sightseeing spots on a map.",
+        "features": [
+          "Spots on a map"
+        ],
+        "targetUsers": [
+          "Anyone planning a trip to Ishigaki Island, Okinawa"
+        ]
+      }
     },
     {
       "slug": "niseko-guide",
@@ -431,7 +728,18 @@
       "targetUsers": [
         "ニセコ旅行・スキー旅行を計画中の人"
       ],
-      "iconUrl": "images/icons/niseko-guide.jpg"
+      "iconUrl": "images/icons/niseko-guide.jpg",
+      "en": {
+        "name": "Niseko Guide",
+        "short": "Explore Niseko's sights on a map.",
+        "seoDescription": "A travel guide app for exploring the Niseko area of Hokkaido on a map.",
+        "features": [
+          "Spots on a map"
+        ],
+        "targetUsers": [
+          "Anyone planning a Niseko ski trip"
+        ]
+      }
     },
     {
       "slug": "ohenro",
@@ -447,7 +755,18 @@
       "targetUsers": [
         "お遍路を計画している人"
       ],
-      "iconUrl": "images/icons/ohenro.jpg"
+      "iconUrl": "images/icons/ohenro.jpg",
+      "en": {
+        "name": "Ohenro: Shikoku Pilgrimage",
+        "short": "A companion for the Shikoku 88-temple pilgrimage.",
+        "seoDescription": "A pilgrimage guide app supporting your journey around Shikoku's 88 sacred temples.",
+        "features": [
+          "Temple guide"
+        ],
+        "targetUsers": [
+          "Anyone planning the Ohenro pilgrimage"
+        ]
+      }
     }
   ]
 }
