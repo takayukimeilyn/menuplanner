@@ -42,15 +42,18 @@ scripts/build-app-pages.mjs  個別ページの生成スクリプト
    - `slug` … URL 用(英小文字とハイフン)
    - `stage` … セクション振り分け: `prenatal` / `baby` / `preschool` / `elementary` / `family` / `other`
    - `featured: true` にするとトップの「注目のアプリ」に大きく表示
-   - `iconUrl` を追加すると、プレースホルダーの代わりにその画像をアイコンとして表示
+   - `iconUrl` … アイコン画像のパス(サイトルート相対、または絶対URL)。
+     `"images/icons/<slug>.jpg"` と書いておけば手順2のスクリプトが自動取得する。
+     未指定ならアプリ名イニシャルのプレースホルダーを表示
 
-2. 個別ページを再生成する(Node.js が必要。依存パッケージなし):
+2. アイコンを App Store から取得し、個別ページを再生成する(Node.js が必要。依存パッケージなし):
 
 ```sh
-node scripts/build-app-pages.mjs
+node scripts/fetch-icons.mjs      # images/icons/<slug>.jpg を保存
+node scripts/build-app-pages.mjs  # apps/<slug>/index.html を生成
 ```
 
-3. 生成された `apps/<slug>/index.html` ごとコミットして push する。
+3. 生成された `images/icons/` と `apps/<slug>/index.html` ごとコミットして push する。
 
 トップページ・一覧ページは apps.json を読むだけなので再生成不要です。
 apps.json から削除したアプリのディレクトリは、スクリプトが自動で掃除します。

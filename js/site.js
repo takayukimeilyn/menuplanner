@@ -33,13 +33,15 @@
     return Array.from(name.trim())[0] || "?";
   }
 
-  /* アイコン。iconUrl があれば画像、なければイニシャルのタイル */
+  /* アイコン。iconUrl があれば画像、なければイニシャルのタイル。
+     iconUrl はサイトルートからの相対パス(または絶対URL)で指定する */
   function iconHtml(app, sizeClass) {
     var cls = "app-icon" + (sizeClass ? " " + sizeClass : "");
     if (app.iconUrl) {
+      var src = /^https?:/.test(app.iconUrl) ? app.iconUrl : root + app.iconUrl;
       return (
         '<span class="' + cls + '">' +
-        '<img src="' + escapeHtml(app.iconUrl) + '" alt="" loading="lazy" width="64" height="64">' +
+        '<img src="' + escapeHtml(src) + '" alt="" loading="lazy" width="64" height="64">' +
         "</span>"
       );
     }

@@ -8,8 +8,16 @@
       "featured": true,
       "short": "音で楽譜をなぞる、毎日続くピアノ練習・音感トレーニング。",
       "seoDescription": "子どものピアノ練習が続かない悩みに。音で楽譜をなぞって練習できる、親子のためのピアノ練習アプリです。",
-      "features": ["音で楽譜をなぞる練習モード", "音感トレーニング", "毎日の練習記録"],
-      "targetUsers": ["ピアノ練習の習慣づけに悩む親子", "音感を育てたい未就学児〜小学生"]
+      "features": [
+        "音で楽譜をなぞる練習モード",
+        "音感トレーニング",
+        "毎日の練習記録"
+      ],
+      "targetUsers": [
+        "ピアノ練習の習慣づけに悩む親子",
+        "音感を育てたい未就学児〜小学生"
+      ],
+      "iconUrl": "images/icons/piano-follow.jpg"
     },
     {
       "slug": "flash-anzan",
@@ -19,8 +27,18 @@
       "featured": true,
       "short": "検定基準準拠の級・段位で、暗算がみるみる速くなる。",
       "seoDescription": "フラッシュ暗算の練習アプリ。珠算検定基準の級・段位、昇級試験、ランキングで毎日3分の計算脳トレが習慣になります。子どもの計算練習にも大人の脳トレにも。",
-      "features": ["検定基準準拠の級・段位と昇級試験", "成績グラフと練習カレンダー", "週間・全期間ランキング", "桁数・スピードを自由に調整"],
-      "targetUsers": ["暗算を速くしたい小中学生", "そろばん・暗算検定の練習をしたい子", "通勤時間に脳トレしたい大人"]
+      "features": [
+        "検定基準準拠の級・段位と昇級試験",
+        "成績グラフと練習カレンダー",
+        "週間・全期間ランキング",
+        "桁数・スピードを自由に調整"
+      ],
+      "targetUsers": [
+        "暗算を速くしたい小中学生",
+        "そろばん・暗算検定の練習をしたい子",
+        "通勤時間に脳トレしたい大人"
+      ],
+      "iconUrl": "images/icons/flash-anzan.jpg"
     },
     {
       "slug": "happy-ear-pitch",
@@ -30,8 +48,15 @@
       "featured": false,
       "short": "遊んで身につく、親子の音感トレーニング。",
       "seoDescription": "絶対音感・相対音感をクイズ形式で楽しく育てる音感トレーニングアプリ。幼児期の耳の成長期にぴったりです。",
-      "features": ["クイズ形式の音感トレーニング", "幼児でも遊べるシンプル操作"],
-      "targetUsers": ["音感を育てたい幼児の親子", "ピアノ・音楽教室に通うお子さま"]
+      "features": [
+        "クイズ形式の音感トレーニング",
+        "幼児でも遊べるシンプル操作"
+      ],
+      "targetUsers": [
+        "音感を育てたい幼児の親子",
+        "ピアノ・音楽教室に通うお子さま"
+      ],
+      "iconUrl": "images/icons/happy-ear-pitch.jpg"
     },
     {
       "slug": "tokei-renshu",
@@ -41,8 +66,14 @@
       "featured": false,
       "short": "はりをまわして遊んで学べる、知育とけい。",
       "seoDescription": "時計の読み方を遊びながら学べる幼児・小学生向けの知育アプリ。針を自分で回して、時間の感覚が身につきます。",
-      "features": ["針を回して学ぶインタラクティブ操作", "段階的なれんしゅうモード"],
-      "targetUsers": ["時計の読み方を覚えたい幼児〜小学校低学年"]
+      "features": [
+        "針を回して学ぶインタラクティブ操作",
+        "段階的なれんしゅうモード"
+      ],
+      "targetUsers": [
+        "時計の読み方を覚えたい幼児〜小学校低学年"
+      ],
+      "iconUrl": "images/icons/tokei-renshu.jpg"
     },
     {
       "slug": "pattern-line",
@@ -52,8 +83,15 @@
       "featured": false,
       "short": "規則性を見つける力を育てるパターンパズル。",
       "seoDescription": "図形の規則性を見つけて解くパターンパズル。小学校受験のパターン問題対策や、論理的思考の土台づくりに。",
-      "features": ["パターン認識パズル", "ファミリー向け設計"],
-      "targetUsers": ["考える力を育てたい幼児の親子", "小学校受験の図形・規則性対策"]
+      "features": [
+        "パターン認識パズル",
+        "ファミリー向け設計"
+      ],
+      "targetUsers": [
+        "考える力を育てたい幼児の親子",
+        "小学校受験の図形・規則性対策"
+      ],
+      "iconUrl": "images/icons/pattern-line.jpg"
     },
     {
       "slug": "tens-friends",
@@ -63,8 +101,15 @@
       "featured": false,
       "short": "「10のかたまり」の感覚が身につく数パズル。",
       "seoDescription": "算数の土台「10の合成・分解」を遊びながら習得できる数パズル。足し算の前に身につけたい数の感覚を育てます。",
-      "features": ["10の補数パズル", "未就学児から遊べる難易度設計"],
-      "targetUsers": ["算数の準備をしたい年中・年長さん", "足し算でつまずきたくない低学年"]
+      "features": [
+        "10の補数パズル",
+        "未就学児から遊べる難易度設計"
+      ],
+      "targetUsers": [
+        "算数の準備をしたい年中・年長さん",
+        "足し算でつまずきたくない低学年"
+      ],
+      "iconUrl": "images/icons/tens-friends.jpg"
     },
     {
       "slug": "number-speed",
@@ -74,8 +119,15 @@
       "featured": false,
       "short": "1からNを最速タップ。瞬発力と集中力に挑戦。",
       "seoDescription": "数字を順番に最速でタップする脳トレゲーム。子どもの集中力トレーニングにも、大人の頭の体操にも。",
-      "features": ["タイムアタック形式", "シンプルで中毒性のあるルール"],
-      "targetUsers": ["集中力を鍛えたい子ども", "スキマ時間に脳トレしたい大人"]
+      "features": [
+        "タイムアタック形式",
+        "シンプルで中毒性のあるルール"
+      ],
+      "targetUsers": [
+        "集中力を鍛えたい子ども",
+        "スキマ時間に脳トレしたい大人"
+      ],
+      "iconUrl": "images/icons/number-speed.jpg"
     },
     {
       "slug": "number-beam",
@@ -85,8 +137,15 @@
       "featured": false,
       "short": "数を「見る力」を鍛える算数ビジョンゲーム。",
       "seoDescription": "数量感覚(ナンバーセンス)を鍛える算数ゲーム。計算の速さの土台になる「数を見る力」を育てます。",
-      "features": ["数量感覚トレーニング", "ゲーム感覚のステージ設計"],
-      "targetUsers": ["算数好きになってほしい小学生", "計算の土台を鍛えたい親子"]
+      "features": [
+        "数量感覚トレーニング",
+        "ゲーム感覚のステージ設計"
+      ],
+      "targetUsers": [
+        "算数好きになってほしい小学生",
+        "計算の土台を鍛えたい親子"
+      ],
+      "iconUrl": "images/icons/number-beam.jpg"
     },
     {
       "slug": "number-grid-sudoku",
@@ -96,8 +155,14 @@
       "featured": false,
       "short": "論理的思考を育てる、シンプルな数独。",
       "seoDescription": "シンプルで遊びやすい数独パズル。子どもの論理的思考トレーニングから大人の脳トレまで。",
-      "features": ["難易度別の数独", "シンプルなUI"],
-      "targetUsers": ["論理パズルが好きな小学生〜大人"]
+      "features": [
+        "難易度別の数独",
+        "シンプルなUI"
+      ],
+      "targetUsers": [
+        "論理パズルが好きな小学生〜大人"
+      ],
+      "iconUrl": "images/icons/number-grid-sudoku.jpg"
     },
     {
       "slug": "word-slash",
@@ -107,8 +172,15 @@
       "featured": false,
       "short": "対義語を斬って学ぶ、ことばのゲーム。",
       "seoDescription": "対義語(はんたいことば)をゲーム感覚で学べる語彙トレーニングアプリ。言葉の力を遊びながら伸ばします。",
-      "features": ["対義語クイズゲーム", "テンポの良い操作感"],
-      "targetUsers": ["語彙を増やしたい小学生", "ことば遊びが好きな親子"]
+      "features": [
+        "対義語クイズゲーム",
+        "テンポの良い操作感"
+      ],
+      "targetUsers": [
+        "語彙を増やしたい小学生",
+        "ことば遊びが好きな親子"
+      ],
+      "iconUrl": "images/icons/word-slash.jpg"
     },
     {
       "slug": "ai-naming",
@@ -118,8 +190,14 @@
       "featured": false,
       "short": "名前カードをスワイプするだけ。AIがあなた好みの名前を提案。",
       "seoDescription": "赤ちゃんの名づけをAIがサポート。名前カードを好き・嫌いでスワイプするだけで、あなたの好みを学習して候補を提案します。",
-      "features": ["スワイプで好みを学習", "AIによる名前提案"],
-      "targetUsers": ["赤ちゃんの名前に悩むプレパパ・プレママ"]
+      "features": [
+        "スワイプで好みを学習",
+        "AIによる名前提案"
+      ],
+      "targetUsers": [
+        "赤ちゃんの名前に悩むプレパパ・プレママ"
+      ],
+      "iconUrl": "images/icons/ai-naming.jpg"
     },
     {
       "slug": "baby-translator",
@@ -129,8 +207,14 @@
       "featured": false,
       "short": "赤ちゃんの泣き声をAIが解析。寝かしつけ音も。",
       "seoDescription": "赤ちゃんの泣き声の意味をAIが解析してサポート。寝かしつけ音機能つきで、はじめての育児に寄り添います。",
-      "features": ["泣き声のAI解析", "寝かしつけサウンド"],
-      "targetUsers": ["泣いている理由がわからず困っている新米パパ・ママ"]
+      "features": [
+        "泣き声のAI解析",
+        "寝かしつけサウンド"
+      ],
+      "targetUsers": [
+        "泣いている理由がわからず困っている新米パパ・ママ"
+      ],
+      "iconUrl": "images/icons/baby-translator.jpg"
     },
     {
       "slug": "baby-bilingual",
@@ -140,8 +224,15 @@
       "featured": false,
       "short": "英語絵本を写真で撮るだけ、ネイティブ音声で読み聞かせ。",
       "seoDescription": "英語の絵本を写真で撮るだけでネイティブ音声が読み上げ。英語が苦手な親でも、親子で英語絵本の読み聞かせができます。",
-      "features": ["絵本を撮影してネイティブ読み上げ", "親子で使えるシンプル設計"],
-      "targetUsers": ["おうち英語を始めたい親子", "英語の発音に自信がないパパ・ママ"]
+      "features": [
+        "絵本を撮影してネイティブ読み上げ",
+        "親子で使えるシンプル設計"
+      ],
+      "targetUsers": [
+        "おうち英語を始めたい親子",
+        "英語の発音に自信がないパパ・ママ"
+      ],
+      "iconUrl": "images/icons/baby-bilingual.jpg"
     },
     {
       "slug": "family-calendar",
@@ -151,8 +242,14 @@
       "featured": false,
       "short": "夫婦で育児・家事の分担を見える化。",
       "seoDescription": "夫婦の育児・家事分担を見える化する共有カレンダー。「言った言わない」をなくして、家族の毎日をスムーズに。",
-      "features": ["家事・育児タスクの共有", "分担の見える化"],
-      "targetUsers": ["家事分担のすれ違いをなくしたい共働き夫婦"]
+      "features": [
+        "家事・育児タスクの共有",
+        "分担の見える化"
+      ],
+      "targetUsers": [
+        "家事分担のすれ違いをなくしたい共働き夫婦"
+      ],
+      "iconUrl": "images/icons/family-calendar.jpg"
     },
     {
       "slug": "station-elevator",
@@ -162,8 +259,14 @@
       "featured": false,
       "short": "エレベーター口を地図で検索。ベビーカーでの外出に。",
       "seoDescription": "駅のエレベーター出口を地図で検索できるアプリ。ベビーカーや車椅子でのお出かけの強い味方です。",
-      "features": ["駅エレベーターの地図検索"],
-      "targetUsers": ["ベビーカーで電車移動する親", "車椅子ユーザー"]
+      "features": [
+        "駅エレベーターの地図検索"
+      ],
+      "targetUsers": [
+        "ベビーカーで電車移動する親",
+        "車椅子ユーザー"
+      ],
+      "iconUrl": "images/icons/station-elevator.jpg"
     },
     {
       "slug": "hotcook-recipes",
@@ -173,8 +276,14 @@
       "featured": false,
       "short": "人気の献立を一発検索。メニュー番号も調理時間もすぐわかる。",
       "seoDescription": "シャープ・ホットクック専用のレシピ検索アプリ。人気献立をメニュー番号・調理時間つきで一発検索できます。",
-      "features": ["ホットクック専用レシピ検索", "メニュー番号・調理時間表示"],
-      "targetUsers": ["ホットクックで毎日の料理を時短したい家庭"]
+      "features": [
+        "ホットクック専用レシピ検索",
+        "メニュー番号・調理時間表示"
+      ],
+      "targetUsers": [
+        "ホットクックで毎日の料理を時短したい家庭"
+      ],
+      "iconUrl": "images/icons/hotcook-recipes.jpg"
     },
     {
       "slug": "bento-recipes",
@@ -184,8 +293,14 @@
       "featured": false,
       "short": "毎日のお弁当・夕飯の献立を簡単管理。",
       "seoDescription": "お弁当と夕飯の献立をカレンダーで管理、買い物リストも自動で。「明日のお弁当どうしよう」を解決します。",
-      "features": ["献立カレンダー", "買い物リスト"],
-      "targetUsers": ["毎朝のお弁当作りに悩む家庭"]
+      "features": [
+        "献立カレンダー",
+        "買い物リスト"
+      ],
+      "targetUsers": [
+        "毎朝のお弁当作りに悩む家庭"
+      ],
+      "iconUrl": "images/icons/bento-recipes.jpg"
     },
     {
       "slug": "ouchi-gohan",
@@ -195,8 +310,14 @@
       "featured": false,
       "short": "ネットで見つけたお気に入りレシピを登録して献立計画。",
       "seoDescription": "ネット検索したお気に入りレシピを一元登録して、献立計画まで立てられる食事管理アプリです。",
-      "features": ["レシピのブックマーク管理", "献立計画"],
-      "targetUsers": ["レシピがブラウザのブックマークに散らばっている人"]
+      "features": [
+        "レシピのブックマーク管理",
+        "献立計画"
+      ],
+      "targetUsers": [
+        "レシピがブラウザのブックマークに散らばっている人"
+      ],
+      "iconUrl": "images/icons/ouchi-gohan.jpg"
     },
     {
       "slug": "interview-ai",
@@ -206,8 +327,14 @@
       "featured": false,
       "short": "AIが面接官に。就活・転職・受験・バイトの面接対策。",
       "seoDescription": "AIが面接官になって模擬面接ができる面接練習アプリ。就活・転職・受験・アルバイトの面接対策に。",
-      "features": ["AI模擬面接", "回答へのフィードバック"],
-      "targetUsers": ["面接本番前に練習したい就活生・転職者・受験生"]
+      "features": [
+        "AI模擬面接",
+        "回答へのフィードバック"
+      ],
+      "targetUsers": [
+        "面接本番前に練習したい就活生・転職者・受験生"
+      ],
+      "iconUrl": "images/icons/interview-ai.jpg"
     },
     {
       "slug": "expenses99",
@@ -217,8 +344,13 @@
       "featured": false,
       "short": "シンプルに続く支出トラッカー。",
       "seoDescription": "シンプルで続けやすい支出記録アプリ。日々の出費をさっと記録して、お金の流れを見える化します。",
-      "features": ["かんたん支出記録"],
-      "targetUsers": ["家計簿が続かなかった人"]
+      "features": [
+        "かんたん支出記録"
+      ],
+      "targetUsers": [
+        "家計簿が続かなかった人"
+      ],
+      "iconUrl": "images/icons/expenses99.jpg"
     },
     {
       "slug": "video-english",
@@ -228,8 +360,14 @@
       "featured": false,
       "short": "好きな動画で英語を学ぶ。字幕翻訳・要約機能つき。",
       "seoDescription": "好きな動画で英語学習。字幕のその場翻訳と要約機能で、楽しみながら英語力を伸ばせます。",
-      "features": ["字幕のその場翻訳", "要約機能"],
-      "targetUsers": ["動画を使って英語学習したい人"]
+      "features": [
+        "字幕のその場翻訳",
+        "要約機能"
+      ],
+      "targetUsers": [
+        "動画を使って英語学習したい人"
+      ],
+      "iconUrl": "images/icons/video-english.jpg"
     },
     {
       "slug": "todo-list",
@@ -239,8 +377,13 @@
       "featured": false,
       "short": "優先度とカテゴリでシンプルに整理できるToDoリスト。",
       "seoDescription": "日々のタスクを優先度やカテゴリでシンプルに整理できるToDoリストアプリです。",
-      "features": ["優先度・カテゴリでのタスク整理"],
-      "targetUsers": ["タスク管理をシンプルに続けたい人"]
+      "features": [
+        "優先度・カテゴリでのタスク整理"
+      ],
+      "targetUsers": [
+        "タスク管理をシンプルに続けたい人"
+      ],
+      "iconUrl": "images/icons/todo-list.jpg"
     },
     {
       "slug": "hawaii-navi",
@@ -250,8 +393,13 @@
       "featured": false,
       "short": "ハワイ旅行の「行きたい」が見つかる。",
       "seoDescription": "ハワイ旅行の観光スポットを簡単検索できる旅行ガイドアプリです。",
-      "features": ["観光スポット検索"],
-      "targetUsers": ["ハワイ旅行を計画中の人"]
+      "features": [
+        "観光スポット検索"
+      ],
+      "targetUsers": [
+        "ハワイ旅行を計画中の人"
+      ],
+      "iconUrl": "images/icons/hawaii-navi.jpg"
     },
     {
       "slug": "ishigaki-guide",
@@ -261,8 +409,13 @@
       "featured": false,
       "short": "石垣島の観光情報を地図で確認。旅行計画に。",
       "seoDescription": "石垣島の観光スポットを地図で確認できる旅行ガイドアプリです。",
-      "features": ["地図でスポット確認"],
-      "targetUsers": ["石垣島旅行を計画中の人"]
+      "features": [
+        "地図でスポット確認"
+      ],
+      "targetUsers": [
+        "石垣島旅行を計画中の人"
+      ],
+      "iconUrl": "images/icons/ishigaki-guide.jpg"
     },
     {
       "slug": "niseko-guide",
@@ -272,8 +425,13 @@
       "featured": false,
       "short": "ニセコの観光情報を地図で確認できるガイドアプリ。",
       "seoDescription": "ニセコ地域の観光スポットを地図で確認できる旅行ガイドアプリです。",
-      "features": ["地図でスポット確認"],
-      "targetUsers": ["ニセコ旅行・スキー旅行を計画中の人"]
+      "features": [
+        "地図でスポット確認"
+      ],
+      "targetUsers": [
+        "ニセコ旅行・スキー旅行を計画中の人"
+      ],
+      "iconUrl": "images/icons/niseko-guide.jpg"
     },
     {
       "slug": "ohenro",
@@ -283,8 +441,13 @@
       "featured": false,
       "short": "四国八十八ヶ所巡礼のおともに。",
       "seoDescription": "四国八十八ヶ所のお遍路をサポートする巡礼ガイドアプリです。",
-      "features": ["札所ガイド"],
-      "targetUsers": ["お遍路を計画している人"]
+      "features": [
+        "札所ガイド"
+      ],
+      "targetUsers": [
+        "お遍路を計画している人"
+      ],
+      "iconUrl": "images/icons/ohenro.jpg"
     }
   ]
 }
