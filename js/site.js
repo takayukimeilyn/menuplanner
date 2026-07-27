@@ -5,15 +5,25 @@
   var body = document.body;
   var page = body.getAttribute("data-page") || "";
   var root = body.getAttribute("data-root") || "./";
+  var lang = body.getAttribute("data-lang") || "ja";
 
   /* ---- 共通ヘルパー ---- */
 
+  /* 多言語フィールドの取得。app.en.<field> があれば英語版で使う */
+  function loc(app, field) {
+    if (lang === "en" && app.en && app.en[field] != null) return app.en[field];
+    return app[field];
+  }
+
   function appStoreUrl(app) {
-    return "https://apps.apple.com/jp/app/id" + app.appStoreId;
+    /* 英語版は国指定なし(閲覧者の国のストアに自動で飛ぶ) */
+    return lang === "en"
+      ? "https://apps.apple.com/app/id" + app.appStoreId
+      : "https://apps.apple.com/jp/app/id" + app.appStoreId;
   }
 
   function appPageUrl(app) {
-    return root + "apps/" + app.slug + "/";
+    return root + (lang === "en" ? "en/" : "") + "apps/" + app.slug + "/";
   }
 
   var ICON_COLORS = [
@@ -47,7 +57,7 @@
     }
     return (
       '<span class="' + cls + '" style="background:' + iconColor(app.slug) + '" aria-hidden="true">' +
-      escapeHtml(iconInitial(app.name)) +
+      escapeHtml(iconInitial(loc(app, "name"))) +
       "</span>"
     );
   }
@@ -59,11 +69,17 @@
   }
 
   function badgeHtml(app) {
+    var badgeImg = lang === "en"
+      ? "images/app-store-badge-en.svg"
+      : "images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg";
+    var alt = lang === "en"
+      ? "Download " + loc(app, "name") + " on the App Store"
+      : "App Storeで「" + app.name + "」をダウンロード";
     return (
       '<a class="store-badge" href="' + appStoreUrl(app) + '" target="_blank" rel="noopener noreferrer"' +
       ' data-track="appstore" data-app-name="' + escapeHtml(app.name) + '">' +
-      '<img src="' + root + 'images/Download_on_the_App_Store_Badge_JP_RGB_blk_100317.svg"' +
-      ' alt="App Storeで「' + escapeHtml(app.name) + '」をダウンロード" loading="lazy" width="120" height="40">' +
+      '<img src="' + root + badgeImg + '"' +
+      ' alt="' + escapeHtml(alt) + '" loading="lazy" width="120" height="40">' +
       "</a>"
     );
   }
@@ -73,9 +89,9 @@
       '<article class="featured-card">' +
       '<div class="card-top">' +
       iconHtml(app, "") +
-      "<h3><a href=\"" + appPageUrl(app) + '">' + escapeHtml(app.name) + "</a></h3>" +
+      "<h3><a href=\"" + appPageUrl(app) + '">' + escapeHtml(loc(app, "name")) + "</a></h3>" +
       "</div>" +
-      "<p>" + escapeHtml(app.short) + "</p>" +
+      "<p>" + escapeHtml(loc(app, "short")) + "</p>" +
       badgeHtml(app) +
       "</article>"
     );
@@ -89,8 +105,8 @@
       '<li class="list-card">' +
       iconHtml(app, "app-icon--sm") +
       '<div class="list-body">' +
-      "<" + tag + "><a href=\"" + appPageUrl(app) + '">' + escapeHtml(app.name) + "</a></" + tag + ">" +
-      "<p>" + escapeHtml(app.short) + "</p>" +
+      "<" + tag + "><a href=\"" + appPageUrl(app) + '">' + escapeHtml(loc(app, "name")) + "</a></" + tag + ">" +
+      "<p>" + escapeHtml(loc(app, "short")) + "</p>" +
       "</div>" +
       '<span class="chevron" aria-hidden="true">›</span>' +
       "</li>"
