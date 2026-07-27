@@ -33,7 +33,9 @@ const esc = (s) =>
 
 function iconHtml(app) {
   if (app.iconUrl) {
-    return `<span class="app-icon app-icon--lg"><img src="${esc(app.iconUrl)}" alt="" loading="lazy" width="92" height="92"></span>`;
+    /* iconUrl はサイトルート相対。個別ページは2階層下にあるので ../../ を付ける */
+    const src = /^https?:/.test(app.iconUrl) ? app.iconUrl : `../../${app.iconUrl}`;
+    return `<span class="app-icon app-icon--lg"><img src="${esc(src)}" alt="" loading="lazy" width="92" height="92"></span>`;
   }
   const initial = Array.from(app.name.trim())[0] ?? "?";
   return `<span class="app-icon app-icon--lg" style="background:${iconColor(app.slug)}" aria-hidden="true">${esc(initial)}</span>`;
